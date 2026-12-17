@@ -1,0 +1,6 @@
+owner: Habibi-Cart
+repo: habibi_cart_app
+provider: github
+private: false
+releaseType: release
+updaterCacheDirName: habibi-j1gs-updater
